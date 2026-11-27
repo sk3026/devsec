@@ -1,0 +1,31 @@
+# Local secrets and overrides; keep the safe template versioned.
+.env
+.env.*
+!.env.example
+**/.env
+**/.env.*
+!**/.env.example
+
+# Python
+**/.venv/
+**/__pycache__/
+**/.pytest_cache/
+**/.mypy_cache/
+**/.ruff_cache/
+*.py[cod]
+.coverage
+coverage.xml
+
+# Local databases
+**/*.db
+**/*.sqlite
+**/*.sqlite3
+
+# Frontend dependencies and builds
+**/node_modules/
+**/dist/
+
+# Local logs and OS metadata
+*.log
+.DS_Store
+Thumbs.db
